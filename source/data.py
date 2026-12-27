@@ -63,5 +63,5 @@ FAQ=[
 ('Combien coûte le rôle de famille d’accueil ?','L’association fournit la nourriture, la litière et le matériel, et prend en charge les frais vétérinaires jusqu’à l’adoption.'),
 ('Comment faire un don à l’association ?','En ligne avec HelloAsso ou PayPal, avec 1 € par mois sur Teaming, par virement (RIB sur demande) ou par chèque à l’ordre de Pour le Bonheur des Loulous, c/o Mairie de Drap, 06340 Drap.'),
 ('Mon don est-il déductible des impôts ?','Oui. L’association est reconnue d’intérêt général et vous remet un reçu fiscal : votre don ouvre droit à une réduction d’impôt de 66 %. Un don de 50 € vous revient à 17 €.'),
-('L’association reprend-elle les animaux ?','Non, elle ne prend pas en charge les abandons ni les placements d’animaux de particuliers.'),
+('Je dois me séparer de mon animal, pouvez-vous m’aider ?','Oui, elle prend en charge des abandons de particuliers. La priorité va aux animaux déjà sans famille, venus de la fourrière ou de la rue, ou victimes de maltraitance.'),
 ]

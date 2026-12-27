@@ -23,13 +23,13 @@
 - [Joyeux](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/joyeux) : chat mâle, 11 ans. N’a jamais assez de câlins. Entente chiens : oui ; chats : oui.
 
 ## Pages
-- [Adopter un chien ou un chat (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/) : Association de protection animale à Drap (06), sans refuge : chiens, chats et lapins à adopter, accueillis en familles d’accueil dans les Alpes-Maritimes.
-- [Chiens, chats et lapins à adopter dans le 06](https://jlshop06.github.io/pour-le-bonheur-des-loulous/adopter) : Les 13 fiches de nos loulous à adopter dans les Alpes-Maritimes : caractère, santé, entente avec chiens, chats et enfants, questionnaire d’adoption.
+- [Adopter un chien ou un chat (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/) : Association de protection animale à Drap (06), sans refuge : chiens, chats et NAC à adopter, accueillis en familles d’accueil dans les Alpes-Maritimes.
+- [Chiens, chats et NAC à adopter dans le 06](https://jlshop06.github.io/pour-le-bonheur-des-loulous/adopter) : Les 13 fiches de nos loulous à adopter dans les Alpes-Maritimes : caractère, santé, entente avec chiens, chats et enfants, questionnaire d’adoption.
 - [Devenir famille d’accueil pour chien ou chat (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/famille-d-accueil) : Accueillez un chien ou un chat jusqu’à son adoption dans les Alpes-Maritimes. Nourriture, matériel et frais vétérinaires pris en charge par l’association.
 - [Faire un don à une association animale du 06](https://jlshop06.github.io/pour-le-bonheur-des-loulous/aider) : Dons HelloAsso, PayPal ou Teaming, matériel, parrainage, bénévolat : toutes les façons d’aider les chiens et chats de Pour le Bonheur des Loulous (06).
 - [Parrainer un chat ou un chien dès 5 € par mois](https://jlshop06.github.io/pour-le-bonheur-des-loulous/parrainage) : Parrainez Nova, Jack, Lulu ou un autre loulou ou malade pour être adopté, dès 5 € par mois. Reçu fiscal et réduction d’impôt de 66 %.
 - [Devenir bénévole en protection animale (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/benevole) : Collectes en magasin, événements, visites d’adoption, administratif : devenez bénévole près de Nice, selon vos disponibilités.
-- [Qui sommes-nous ? Association animale à Drap (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/association) : Des bénévoles des Alpes-Maritimes qui sauvent chiens, chats et lapins, stérilisent les chats errants et rapatrient des chiens de l’île Maurice.
+- [Qui sommes-nous ? Association animale à Drap (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/association) : Des bénévoles des Alpes-Maritimes qui sauvent chiens, chats et NAC, stérilisent les chats errants et rapatrient des chiens de l’île Maurice.
 - [Nos adoptés : les histoires heureuses](https://jlshop06.github.io/pour-le-bonheur-des-loulous/adoptes) : Zelda, Phoebe, Tsuki et tous les autres : les chiens et chats de Pour le Bonheur des Loulous qui ont trouvé leur famille pour la vie.
 - [Accueillir un chien ou un chat adopté : nos conseils](https://jlshop06.github.io/pour-le-bonheur-des-loulous/conseils) : La règle des 3 jours, 3 semaines, 3 mois, les promenades du chiot, les dangers de la maison pour un chaton : bien préparer l’arrivée de votre loulou.
 - [Boutique solidaire pour les animaux](https://jlshop06.github.io/pour-le-bonheur-des-loulous/boutique) : Porte-clés en cuir, bracelets, magnets et plaques pour amoureux des animaux, vendus au profit de l’association Pour le Bonheur des Loulous (06).
@@ -62,6 +62,6 @@ En ligne avec HelloAsso ou PayPal, avec 1 € par mois sur Teaming, par virement
 ### Mon don est-il déductible des impôts ?
 Oui. L’association est reconnue d’intérêt général et vous remet un reçu fiscal : votre don ouvre droit à une réduction d’impôt de 66 %. Un don de 50 € vous revient à 17 €.
 
-### L’association reprend-elle les animaux ?
-Non, elle ne prend pas en charge les abandons ni les placements d’animaux de particuliers.
+### Je dois me séparer de mon animal, pouvez-vous m’aider ?
+Oui, elle prend en charge des abandons de particuliers. La priorité va aux animaux déjà sans famille, venus de la fourrière ou de la rue, ou victimes de maltraitance.
 

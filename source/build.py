@@ -3,10 +3,10 @@ import json,os,re,shutil,base64,html
 from datetime import date
 from PIL import Image
 from data import *
-BASE='https://pourlebonheurdesloulous.fr'
 NOM='Pour le Bonheur des Loulous'
 JOUR='2026-12-27'
 DEMO=True  # True : non indexé par Google tant que l'association n'a pas validé. Passer à False pour la mise en ligne officielle.
+BASE='https://jlshop06.github.io/pour-le-bonheur-des-loulous' if DEMO else 'https://pourlebonheurdesloulous.fr'
 RACINE='/pour-le-bonheur-des-loulous/' if DEMO else '/'
 paw=json.load(open('paw.json'))
 css=open('site.css').read();js=open('site.js').read()

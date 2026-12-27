@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pourlebonheurdesloulous.fr/sitemap.xml
+Sitemap: https://jlshop06.github.io/pour-le-bonheur-des-loulous/sitemap.xml

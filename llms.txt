@@ -5,7 +5,7 @@
 - E-mail : pourlebonheurdesloulous@gmail.com
 - Facebook : https://www.facebook.com/profile.php?id=61579453816577
 - Instagram : https://www.instagram.com/pourlebonheurdesloulous/
-- Collecte : chaque premier samedi du mois, de 9 h à 19 h, à Intermarché Cantaron
+- Collecte : chaque premier samedi du mois, de 8 h 30 à 19 h 30, à Intermarché Cantaron
 
 ## Animaux à l’adoption (au 27 décembre 2026)
 - [Falko](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/falko) : chien mâle, 7 ans et demi, 30 kg. Très affectueux, joueur et proche de l’humain. Entente chiens : oui ; chats : non.
@@ -18,13 +18,10 @@
 - [Xena](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/xena) : chatte, 2 ans. Joueuse, affectueuse et exclusive. Entente chiens : non ; chats : non.
 - [Tigrou](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/tigrou) : chat mâle, 10 ans. Exclusif, bavard, joueur et affectueux. Entente chiens : à vérifier avec nous ; chats : non.
 - [Vanilla et Cookie](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/vanilla-cookie) : lapins nains, 1 an et demi. Inséparables, à adopter ensemble. Entente chiens : à vérifier avec nous ; chats : à vérifier avec nous.
-- [Chablan](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/chablan) : chat mâle, 11 ans. Très gentil et affectueux. Entente chiens : oui ; chats : oui.
-- [Filou](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/filou) : chat mâle, 11 ans. Très gentil, avec une oreille qui fait son charme. Entente chiens : oui ; chats : oui.
-- [Joyeux](https://jlshop06.github.io/pour-le-bonheur-des-loulous/loulous/joyeux) : chat mâle, 11 ans. N’a jamais assez de câlins. Entente chiens : oui ; chats : oui.
 
 ## Pages
 - [Adopter un chien ou un chat (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/) : Association de protection animale à Drap (06), sans refuge : chiens, chats et NAC à adopter, accueillis en familles d’accueil dans les Alpes-Maritimes.
-- [Chiens, chats et NAC à adopter dans le 06](https://jlshop06.github.io/pour-le-bonheur-des-loulous/adopter) : Les 13 fiches de nos loulous à adopter dans les Alpes-Maritimes : caractère, santé, entente avec chiens, chats et enfants, questionnaire d’adoption.
+- [Chiens, chats et NAC à adopter dans le 06](https://jlshop06.github.io/pour-le-bonheur-des-loulous/adopter) : Les 10 fiches de nos loulous à adopter dans les Alpes-Maritimes : caractère, santé, entente avec chiens, chats et enfants, questionnaire d’adoption.
 - [Devenir famille d’accueil pour chien ou chat (06)](https://jlshop06.github.io/pour-le-bonheur-des-loulous/famille-d-accueil) : Accueillez un chien ou un chat jusqu’à son adoption dans les Alpes-Maritimes. Nourriture, matériel et frais vétérinaires pris en charge par l’association.
 - [Faire un don à une association animale du 06](https://jlshop06.github.io/pour-le-bonheur-des-loulous/aider) : Dons HelloAsso, PayPal ou Teaming, matériel, parrainage, bénévolat : toutes les façons d’aider les chiens et chats de Pour le Bonheur des Loulous (06).
 - [Parrainer un chat ou un chien dès 5 € par mois](https://jlshop06.github.io/pour-le-bonheur-des-loulous/parrainage) : Parrainez Nova, Jack, Lulu ou un autre loulou ou malade pour être adopté, dès 5 € par mois. Reçu fiscal et réduction d’impôt de 66 %.
@@ -48,7 +45,7 @@ Non : l’association n’a ni refuge ni box. Tous les animaux vivent en famille
 Choisissez un loulou, puis remplissez le questionnaire d’adoption indiqué sur sa fiche. Si votre foyer lui correspond, l’association vous contacte pour organiser une rencontre.
 
 ### Combien coûte une adoption ?
-Le montant dépend de l’animal et figure sur sa fiche : frais d’adoption, frais réduits ou don libre. Pour plusieurs chats seniors, c’est un don libre de 50 € minimum.
+Le montant dépend de l’animal et figure sur sa fiche : frais d’adoption, frais réduits ou don libre. Pour certains animaux âgés, c’est un don libre.
 
 ### Les animaux sont-ils vaccinés et stérilisés ?
 Chaque fiche détaille la situation de l’animal : identification, vaccins, déparasitage, stérilisation, tests et bilan sanguin. Un certificat de santé et un certificat d’engagement sont fournis.

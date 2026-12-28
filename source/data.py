@@ -54,11 +54,14 @@ dict(s='joyeux',vieux=1,n='Joyeux',e='chat',g='m',age='11 ans',kg='',maj='du 4 j
  t=['Joyeux est un chat vraiment très gentil et très affectueux. Il n’a jamais assez de câlins !','Il peut être adopté avec son frère, tout aussi gentil mais plus craintif.'],
  v=['Une famille calme et présente, des personnes retraitées par exemple','Pas de jeunes enfants']+CHAT,sante=['Identifié','Vacciné','Déparasité (interne et externe)','Castré','Tests FIV et FeLV négatifs','Bilan sanguin OK'],f='Don libre, 50 € minimum.',im=['joyeux']),
 ]
+# Gardés par leur famille d'accueil (à confirmer) : fiches retirées du site le 28/12/2026. Vider cette liste pour les remettre.
+RETIRES={'joyeux','filou','chablan'}
+A=[a for a in A if a['s'] not in RETIRES]
 FAQ=[
 ('Où se trouve l’association Pour le Bonheur des Loulous ?','L’association est basée à Drap (06340), dans la vallée du Paillon, près de Nice. Ses animaux sont proposés à l’adoption dans les Alpes-Maritimes.'),
 ('Peut-on visiter un refuge ?','Non : l’association n’a ni refuge ni box. Tous les animaux vivent en famille d’accueil jusqu’à leur adoption.'),
 ('Comment adopter un chien ou un chat ?','Choisissez un loulou, puis remplissez le questionnaire d’adoption indiqué sur sa fiche. Si votre foyer lui correspond, l’association vous contacte pour organiser une rencontre.'),
-('Combien coûte une adoption ?','Le montant dépend de l’animal et figure sur sa fiche : frais d’adoption, frais réduits ou don libre. Pour plusieurs chats seniors, c’est un don libre de 50 € minimum.'),
+('Combien coûte une adoption ?','Le montant dépend de l’animal et figure sur sa fiche : frais d’adoption, frais réduits ou don libre. Pour certains animaux âgés, c’est un don libre.'),
 ('Les animaux sont-ils vaccinés et stérilisés ?','Chaque fiche détaille la situation de l’animal : identification, vaccins, déparasitage, stérilisation, tests et bilan sanguin. Un certificat de santé et un certificat d’engagement sont fournis.'),
 ('Combien coûte le rôle de famille d’accueil ?','L’association fournit la nourriture, la litière et le matériel, et prend en charge les frais vétérinaires jusqu’à l’adoption.'),
 ('Comment faire un don à l’association ?','En ligne avec HelloAsso ou PayPal, avec 1 € par mois sur Teaming, par virement (RIB sur demande) ou par chèque à l’ordre de Pour le Bonheur des Loulous, c/o Mairie de Drap, 06340 Drap.'),
